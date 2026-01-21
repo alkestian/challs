@@ -42,6 +42,6 @@ public class Car {
     }
 
     public void displayAll() {
-        System.out.printf("Car\nMake: %s\nModel: %s\nHP: %d\n", this.make, this.model, this.horsePower);
+        System.out.printf("Make: %s\nModel: %s\nHP: %d\n", this.make, this.model, this.horsePower);
     }
 }

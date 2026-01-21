@@ -20,6 +20,8 @@ public class FamilySaloon extends Car {
 
     @Override
     public void displayAll() {
-        System.out.printf("Family Saloon\nMake: %s\nModel: %s\nHP: %d\nMetallic: %s", this.getMake(), this.getModel(), this.getHP(), this.metallicPaint);
+        System.out.println("Family Saloon");
+        super.displayAll();
+        System.out.printf("Metallic: %s\n", this.metallicPaint);
     }
 }

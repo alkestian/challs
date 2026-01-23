@@ -4,19 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fef7ac2d-f98c-492a-b675-88efee6b5f79" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/challs/carFactory/Car.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/challs/carFactory/Car.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/challs/carFactory/F1.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/challs/carFactory/F1.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/challs/carFactory/FamilySaloon.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/challs/carFactory/FamilySaloon.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/challs/carFactory/Main.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/challs/carFactory/Main.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/out/production/challs/carFactory/RallyCar.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/challs/carFactory/RallyCar.class" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/carFactory/Car.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/carFactory/Car.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/carFactory/F1.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/carFactory/F1.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/carFactory/FamilySaloon.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/carFactory/FamilySaloon.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/carFactory/Main.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/carFactory/Main.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/carFactory/RallyCar.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/carFactory/RallyCar.java" afterDir="false" />
-    </list>
+    <list default="true" id="fef7ac2d-f98c-492a-b675-88efee6b5f79" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -44,41 +32,60 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Application.CarphoneWarehouse.executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main (1).executor&quot;: &quot;Run&quot;,
-    &quot;Application.Main.executor&quot;: &quot;Run&quot;,
-    &quot;Application.amazonBook.Main.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Camer/repos/qub/challs&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;C:/Users/Camer/repos/qub/challs/src/Main.java&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.CarphoneWarehouse.executor": "Run",
+    "Application.DictAttack.executor": "Run",
+    "Application.Main (1).executor": "Run",
+    "Application.Main.executor": "Run",
+    "Application.amazonBook.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Camer/repos/qub/challs",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "C:/Users/Camer/repos/qub/challs/src/Main.java",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
-  <component name="RunManager" selected="Application.Main">
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Camer\repos\qub\challs\src" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.DictAttack">
     <configuration name="CarphoneWarehouse" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="blackFriday.CarphoneWarehouse" />
       <module name="challs" />
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="blackFriday.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DictAttack" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="dictAttack.DictAttack" />
+      <module name="challs" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="dictAttack.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -113,12 +120,14 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.DictAttack" />
       <item itemvalue="Application.CarphoneWarehouse" />
       <item itemvalue="Application.amazonBook.Main" />
       <item itemvalue="Application.Main" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.DictAttack" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.CarphoneWarehouse" />
         <item itemvalue="Application.amazonBook.Main" />
@@ -142,7 +151,9 @@
       <updated>1768939004643</updated>
       <workItem from="1768939005936" duration="2859000" />
       <workItem from="1768941896605" duration="2606000" />
-      <workItem from="1768982128450" duration="2612000" />
+      <workItem from="1768982128450" duration="2697000" />
+      <workItem from="1769157739686" duration="1221000" />
+      <workItem from="1769158998005" duration="1201000" />
     </task>
     <servers />
   </component>

@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fef7ac2d-f98c-492a-b675-88efee6b5f79" name="Changes" comment="" />
+    <list default="true" id="fef7ac2d-f98c-492a-b675-88efee6b5f79" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/tablets/Tablet.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tablets/TabletsAreUs.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -38,6 +43,7 @@
     "Application.DictAttack.executor": "Run",
     "Application.Main (1).executor": "Run",
     "Application.Main.executor": "Run",
+    "Application.TabletsAreUs.executor": "Run",
     "Application.amazonBook.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
@@ -47,7 +53,7 @@
     "ignore.virus.scanning.warn.message": "true",
     "junie.onboarding.icon.badge.shown": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/Camer/repos/qub/challs",
+    "last_opened_file_path": "/home/alkestian/repos/qub/challs",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -66,7 +72,7 @@
       <recent name="C:\Users\Camer\repos\qub\challs\src" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.DictAttack">
+  <component name="RunManager" selected="Application.TabletsAreUs">
     <configuration name="CarphoneWarehouse" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="blackFriday.CarphoneWarehouse" />
       <module name="challs" />
@@ -106,6 +112,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="TabletsAreUs" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="tablets.TabletsAreUs" />
+      <module name="challs" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="tablets.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="amazonBook.Main" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="amazonBook.Main" />
       <module name="challs" />
@@ -120,6 +139,7 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="Application.TabletsAreUs" />
       <item itemvalue="Application.DictAttack" />
       <item itemvalue="Application.CarphoneWarehouse" />
       <item itemvalue="Application.amazonBook.Main" />
@@ -127,6 +147,7 @@
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.TabletsAreUs" />
         <item itemvalue="Application.DictAttack" />
         <item itemvalue="Application.Main" />
         <item itemvalue="Application.CarphoneWarehouse" />
@@ -137,8 +158,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.26199.169" />
-        <option value="bundled-js-predefined-d6986cc7102b-9c94529fcfe0-JavaScript-IU-252.26199.169" />
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.25557.131" />
+        <option value="bundled-js-predefined-d6986cc7102b-b598e85cdad2-JavaScript-IU-252.25557.131" />
       </set>
     </attachedChunks>
   </component>
@@ -154,6 +175,7 @@
       <workItem from="1768982128450" duration="2697000" />
       <workItem from="1769157739686" duration="1221000" />
       <workItem from="1769158998005" duration="1201000" />
+      <workItem from="1769200189035" duration="5205000" />
     </task>
     <servers />
   </component>

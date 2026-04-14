@@ -1,0 +1,8 @@
+Beer [beerName=Chimay Blue, beerStyle=Belgian Strong Ale, country=Belgium, abv=9.0]
+Beer [beerName=Dogfish Head 90 Minute IPA, beerStyle=IPA, country=United States, abv=9.0]
+Beer [beerName=Leffe Blonde, beerStyle=Belgian Blonde Ale, country=Belgium, abv=6.6]
+Beer [beerName=Ballantine IPA, beerStyle=IPA, country=United States, abv=7.2]
+Beer [beerName=Ayinger Celebrator Doppelbock, beerStyle=Doppelbock, country=Germany, abv=6.7]
+Beer [beerName=Leffe Brune, beerStyle=Dubbel, country=Belgium, abv=6.5]
+Beer [beerName=Sierra Nevada Torpedo Extra IPA, beerStyle=IPA, country=United States, abv=7.2]
+Beer [beerName=Red Horse Beer, beerStyle=Strong Pale Lager, country=Philippines, abv=6.9]
